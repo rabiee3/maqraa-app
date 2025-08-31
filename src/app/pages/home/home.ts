@@ -9,8 +9,5 @@ import { RouterLink } from '@angular/router';
 })
 export class HomeComponent {
   constructor() {
-    if (sessionStorage.getItem('isLoggedIn') !== 'true') {
-      window.location.href = '/login';
-    }
   }
 }
